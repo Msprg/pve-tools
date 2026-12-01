@@ -27,3 +27,25 @@ Description: persistent console scrollback for Proxmox VE guests
  and terminal queries cannot act on the live terminal. With python3-pyte the
  history is rendered through a terminal emulator first.
 
+Package: pve-mods
+Architecture: all
+Version: 2.1.1+pvetools1
+Priority: optional
+Section: misc
+Maintainer: Msprg <18015488+Msprg@users.noreply.github.com>
+Original-Maintainer: Meliox <meliox@users.noreply.github.com>
+Installed-Size: 343
+Depends: perl, librrds-perl, patch
+Suggests: intel-gpu-tools, lm-sensors, upsc, nvidia-smi
+Filename: pool/main/pve-mods/pve-mods_2.1.1+pvetools1_all.deb
+Size: 60934
+MD5sum: ff28af877cf02e0370685db31f232c32
+SHA1: 9e31ace0421e28ba6189e6068db20da857f8595b
+SHA256: f43ff384396fdd9486b989a14fd7d978db3b7b9a311fedcfc1e1ce32e072cda4
+SHA512: 39d1738b7c113d360b038044ef8c5223ca0730504ab678010ad67d19108345ce1ff3ca8c25b2b5e65ac022ad6b0de812ca7526aa78f2930e209773eb285e59fa
+Homepage: https://github.com/Meliox/PVE-mods
+Description: Proxmox VE UI modifications
+ Extends the Proxmox VE web interface with various information.
+ See respective mods for more information
+ After installation, run: pve-mods-configure
+

@@ -1,28 +1,28 @@
 Architectures: amd64 arm64
 Codename: stable
 Components: main
-Date: Sun, 08 Nov 2026 22:21:48 +0000
+Date: Tue, 01 Dec 2026 15:56:51 +0000
 Description: pve-tools: add-ons for Proxmox VE (https://github.com/Msprg/pve-tools)
 Label: pve-tools
 Origin: pve-tools
 Suite: stable
 MD5Sum:
- 76109d78f950c285db63b12cc9273261             1471 main/binary-amd64/Packages
- 75094516a372da5bef2f785a14487fa9              929 main/binary-amd64/Packages.gz
- 76109d78f950c285db63b12cc9273261             1471 main/binary-arm64/Packages
- 75094516a372da5bef2f785a14487fa9              929 main/binary-arm64/Packages.gz
+ 59e77079b82b9e1f61bb6e3f7bef1259             2408 main/binary-amd64/Packages
+ 5999e10e2733e5eeb7856045c2ce2b4e             1342 main/binary-amd64/Packages.gz
+ 59e77079b82b9e1f61bb6e3f7bef1259             2408 main/binary-arm64/Packages
+ 5999e10e2733e5eeb7856045c2ce2b4e             1342 main/binary-arm64/Packages.gz
 SHA1:
- be649a0955a322735a74679d00dd7f6a88689b90             1471 main/binary-amd64/Packages
- 05199fbd6d94d40757b48cebca216209c9b5bd98              929 main/binary-amd64/Packages.gz
- be649a0955a322735a74679d00dd7f6a88689b90             1471 main/binary-arm64/Packages
- 05199fbd6d94d40757b48cebca216209c9b5bd98              929 main/binary-arm64/Packages.gz
+ 8506e1dd372c6b14706c25fb7382dd68c16306ad             2408 main/binary-amd64/Packages
+ 71079d36d5cac68b26e2b47a027f5c4c8fe8afb5             1342 main/binary-amd64/Packages.gz
+ 8506e1dd372c6b14706c25fb7382dd68c16306ad             2408 main/binary-arm64/Packages
+ 71079d36d5cac68b26e2b47a027f5c4c8fe8afb5             1342 main/binary-arm64/Packages.gz
 SHA256:
- 060b703a34eb9478ef845a8a34e2f6a7bc305ad0c5c6faeb38b7bcdd3bfa750c             1471 main/binary-amd64/Packages
- 95e41ca7ba9f805b9e2dab16a5ec5460abd8cc7ffda5c821eeab40d79863a5c2              929 main/binary-amd64/Packages.gz
- 060b703a34eb9478ef845a8a34e2f6a7bc305ad0c5c6faeb38b7bcdd3bfa750c             1471 main/binary-arm64/Packages
- 95e41ca7ba9f805b9e2dab16a5ec5460abd8cc7ffda5c821eeab40d79863a5c2              929 main/binary-arm64/Packages.gz
+ 85cd59f4194f479eb4a875915af0fd1e79537b8008700feda253ed3ca9f1b17d             2408 main/binary-amd64/Packages
+ a86d996f2b1f00720455b297bf2bf60aa346f40487fd02618c230396dd6bce50             1342 main/binary-amd64/Packages.gz
+ 85cd59f4194f479eb4a875915af0fd1e79537b8008700feda253ed3ca9f1b17d             2408 main/binary-arm64/Packages
+ a86d996f2b1f00720455b297bf2bf60aa346f40487fd02618c230396dd6bce50             1342 main/binary-arm64/Packages.gz
 SHA512:
- 8c5dbe41eb6c332f8d57bfd2b239661067da13d285b1d73a8eb01b1797dea931d357dd12b99c60a7238605b9c255936437c235973442b8246b13c51eb3f48ead             1471 main/binary-amd64/Packages
- 6581c0ee2fd935a4656469e30e388572957df3dc1198dbfd5fc275e072f01559d13aead4b60c606d19aa485ca16a28049b278531e1add1dde73d91fb1377c688              929 main/binary-amd64/Packages.gz
- 8c5dbe41eb6c332f8d57bfd2b239661067da13d285b1d73a8eb01b1797dea931d357dd12b99c60a7238605b9c255936437c235973442b8246b13c51eb3f48ead             1471 main/binary-arm64/Packages
- 6581c0ee2fd935a4656469e30e388572957df3dc1198dbfd5fc275e072f01559d13aead4b60c606d19aa485ca16a28049b278531e1add1dde73d91fb1377c688              929 main/binary-arm64/Packages.gz
+ 1fe00689187106073f04b5d4d3c33ff702ef905e122325c7671ca2204f8c009e4ee8b4294a92ccda81fd264594c6e6771744384f42dbcda0b7687043c3ae81ff             2408 main/binary-amd64/Packages
+ 377220d976207a41238bda480586a4fb3187da4c0921f78f78a611f51094714113b7f02286d59e6e09083d6589872e0f1f9f49210d6c880a8eb5801d1fd441b0             1342 main/binary-amd64/Packages.gz
+ 1fe00689187106073f04b5d4d3c33ff702ef905e122325c7671ca2204f8c009e4ee8b4294a92ccda81fd264594c6e6771744384f42dbcda0b7687043c3ae81ff             2408 main/binary-arm64/Packages
+ 377220d976207a41238bda480586a4fb3187da4c0921f78f78a611f51094714113b7f02286d59e6e09083d6589872e0f1f9f49210d6c880a8eb5801d1fd441b0             1342 main/binary-arm64/Packages.gz
