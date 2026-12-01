@@ -7,7 +7,7 @@ a commit you have read. Pins below were checked on 2026-11-08.
 ## Web UI mods - Meliox/PVE-mods
 
 Now packaged in this repository as [`pve-mods`](packages/pve-mods/) (built from the fork
-Msprg/PVE-mods; PVE 9.0+). The package README also covers the archived v1 script for PVE 7/8.
+Msprg/PVE-mods; PVE 9.2+). The package README also covers the archived v1 script for PVE 7/8.
 
 ## Subscription notice removal - community-scripts/ProxmoxVE
 
