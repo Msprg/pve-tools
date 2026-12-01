@@ -2,7 +2,8 @@
 
 [Meliox/PVE-mods](https://github.com/Meliox/PVE-mods) packaged from the fork
 [Msprg/PVE-mods](https://github.com/Msprg/PVE-mods), so it installs and upgrades from the
-pve-tools apt repository next to the other packages. **PVE 9.0+ only** (as upstream).
+pve-tools apt repository next to the other packages. **PVE 9.2+** (as upstream; some mods need
+recent pve-manager / proxmox-widget-toolkit versions).
 
 Upstream's mods, enabled individually with `pve-mods-configure`:
 
@@ -10,6 +11,12 @@ Upstream's mods, enabled individually with `pve-mods-configure`:
   system info on the node summary page
 - `nag_screen` - removes the subscription notice (don't combine with another no-nag patch,
   e.g. the community-scripts apt hook)
+- `node_search` - guest IP/MAC addresses, hostname and OS in the resource lists and the global
+  search, with address search and numeric IP sorting
+- `guest_summary` - VM and CT summary graphs merged into five charts, with CPU/memory/IO
+  pressure stall information
+- `oidc_console_access` - lets selected groups (including OIDC-synced ones) use the node
+  Upgrade console and/or the root Shell
 
 The mods patch PVE's web UI files. The package reverts and re-applies them across its own
 upgrades, and can re-apply them after pve-manager upgrades (dpkg triggers; enable "Auto
@@ -65,7 +72,7 @@ v1 before installing v2 (`pve-mods-configure` refuses to run while v1 is install
    useful).
 2. In pve-tools: `git -C packages/pve-mods/source pull`, bump `REVISION` in `pvetools.conf`,
    commit (the submodule pin moves with the commit).
-3. Tag and push `pve-mods-v<version>`, e.g. `pve-mods-v2.1.1+pvetools2` (`scripts/pkg-version.sh
+3. Tag and push `pve-mods-v<version>`, e.g. `pve-mods-v2.2.4+pvetools2` (`scripts/pkg-version.sh
    packages/pve-mods` prints it).
 
 ### Moving to a new upstream release

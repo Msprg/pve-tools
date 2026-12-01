@@ -7,7 +7,7 @@ uninstall like the rest of the system - and survive PVE upgrades.
 | Package | What it does |
 |---|---|
 | [pve-console-log](packages/pve-console-log/) | Persistent console scrollback: logs VM serial and CT consoles from guest start and replays the tail when you open the console in the web GUI, so it is no longer blank. |
-| [pve-mods](packages/pve-mods/) | [Meliox/PVE-mods](https://github.com/Meliox/PVE-mods) (web UI mods: node sensors/GPU/UPS/storage health, no-nag), built from the fork [Msprg/PVE-mods](https://github.com/Msprg/PVE-mods). PVE 9.0+ only. |
+| [pve-mods](packages/pve-mods/) | [Meliox/PVE-mods](https://github.com/Meliox/PVE-mods) (web UI mods: node sensors/GPU/UPS/storage health, guest search and graphs, no-nag), built from the fork [Msprg/PVE-mods](https://github.com/Msprg/PVE-mods). PVE 9.2+. |
 
 ## Install
 
